@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: "bundler"
+    directories:
+      - "/"
+      - "/engine"
+    schedule:
+      interval: "weekly"
+    # Disables version updates so only security update PRs appear.
+    open-pull-requests-limit: 0
+    groups:
+      security-bundle:
+        applies-to: "security-updates"
+        patterns:
+          - "*"
