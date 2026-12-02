@@ -14,11 +14,5 @@ DEPENDENCIES
   addressable (~> 2.7)
   rack (~> 2.2)
 
-CHECKSUMS
-  addressable (2.7.0) sha256=5e9b62fe1239091ea9b2893cd00ffe1bcbdd9371f4e1d35fac595c98c5856cbb
-  bundler (4.0.18) sha256=02d9a17429de1847b4e0c9f27a9ee4b20c0a74c0a641b4e77195d6019e3618ac
-  public_suffix (4.0.7) sha256=8be161e2421f8d45b0098c042c06486789731ea93dc3a896d30554ee38b573b8
-  rack (2.2.3) sha256=2638e7eb6689a5725c7e16f30cc4aa4e31694dc3ca30d790952526781bd0bb44
-
 BUNDLED WITH
   4.0.18
