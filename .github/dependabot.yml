@@ -11,5 +11,6 @@ updates:
     groups:
       security-bundle:
         applies-to: "security-updates"
+        group-by: "dependency-name"
         patterns:
           - "*"
